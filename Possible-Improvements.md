@@ -3,3 +3,7 @@ Indent in all paragraphs in all pages (where sensible)
 When in a job post, can return to previous page
 
 Consolidate all identical parts of the website (header, footer, navbar) to one area to be referenced
+
+Sidebar
+
+Better scaling for screen sizes
