@@ -7,3 +7,5 @@ Consolidate all identical parts of the website (header, footer, navbar) to one a
 Sidebar
 
 Better scaling for screen sizes
+
+Better file management
